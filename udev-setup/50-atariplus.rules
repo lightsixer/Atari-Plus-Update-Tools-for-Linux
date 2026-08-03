@@ -1,0 +1,5 @@
+SUBSYSTEM=="usb", ATTR{idVendor}=="1c58", ATTR{idProduct}=="0095", MODE="0666"
+SUBSYSTEM=="usb", ATTR{idVendor}=="2207", ATTR{idProduct}=="310c", MODE="0666"
+SUBSYSTEM=="usb", ATTR{idVendor}=="0e6a", ATTR{idProduct}=="4010", MODE="0666"
+SUBSYSTEM=="usb", ATTR{idVendor}=="0e6a", ATTR{idProduct}=="40d0", MODE="0666"
+
