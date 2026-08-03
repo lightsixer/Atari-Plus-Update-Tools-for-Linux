@@ -9,7 +9,7 @@ The Linux build of the Atari+ Update Tools is distributed as either a standalone
 * [Jump to Live USB ISO Notes](#live-usb)
 * [Jump to 2600+ Update Instructions](#updating-the-atari-2600)
 * [Jump to 7800+ Update Instructions](#updating-the-atari-7800)
-* [Jump to 2600+ Pac-Man Edition Update Instructions](#updating-the-atari-2600-pacman-edition)
+* [Jump to 2600+ Pac-Man Edition Update Instructions](#updating-the-atari-2600-pac-man-edition)
 
 ## AppImage releases for desktop Linux distros ##
 
