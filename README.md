@@ -80,7 +80,7 @@ Please consult the following link for recommended software and instructions to w
 
 [balena Etcher](https://etcher.balena.io/)
 
-If you are familiar with this procedure you may of course use the tool image writing of your choice.
+If you are familiar with this procedure you may of course use the image writing tool of your choice.
 
 
 ### Using the Live USB ###
