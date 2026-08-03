@@ -15,6 +15,8 @@ The Linux build of the Atari+ Update Tools is distributed as either a standalone
 
 For most Linux users the tool is distributed as a set of AppImage packaged executables.  These are simple to use and require no installation.  The application has minimal dependencies, requiring only GTK 3.0, libusb and fuse3 (for AppImage support).  Generally you should **NOT** need to install these packages, as they are included by default in the majority of current distros.  
 
+These packages have been tested to launch and run on recent versions of Fedora, Debian and Ubuntu.  They should run successfully on any reasonably current popular distro releases, but your experience may vary.
+
 ### One-time udev rule setup for Linux: ###
 
 In Linux you will need to setup udev rules to enable user space access to the specific USB devices found in Atari+ consoles.  This is so that you do not need to run the installer with elevated privileges (which is not recommended or supported).  The release artifacts include a file called linux_udev_setup.zip which needs to be extracted on your local system.  The zip archive contains a rules file and a simple install script.  You will need sudo access to your system and will need to run the script or execute the same commands to install the udev rule.  With these commands you won't need to reboot for the new rules to take effect.
