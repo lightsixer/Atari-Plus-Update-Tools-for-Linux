@@ -48,65 +48,6 @@ The file must be marked as executable.  Often you can right-click in your distro
 Then just run the .AppImage file from its download directory like any other command or application.
 
 
-
-## Live USB ##
-
-As an alternative to using the AppImage, you can get the Linux update tools bundle as an all-in-one bootable Live USB image.  This image can be written to a cheap USB thumb drive and booted from most x86-64 hardware, including older Intel Mac hardware.  You will need to determine how to access the boot menu of your specific computer, which often involves tapping a key like Esc, F9 or F12 (or the Option key on Intel Macs) while the computer is initially powering on.
-
-**WARNING:**  *Newer laptops that run Windows 11 frequently come with SecureBoot enabled.  It is not recommended to disable SecureBoot, but you may have to modify a setting in your UEFI BIOS to enable the Microsoft 3rd Party CA in order to allow the Live USB image to boot (consult the help and documentation for your specific machine).  The Live USB image is UEFI compatible and has a valid signature.  However on some machines altering these settings MAY force you to provide a BitLocker 48-digit recovery key to get back into Windows.  You will need a phone or separate computer to access your recover key from Microsoft.  More info at the following link*
-
-[Find your BitLocker recovery key](https://support.microsoft.com/en-us/windows/security/encryption/find-your-bitlocker-recovery-key)
-
-*It may be more prudent to gather your recovery key from the local system BEFORE making any BIOS configuration changes, such as with the following commands:*
-
-**Cmd:**
-`manage-bde -protectors -get C:`
-
-**PowerShell:**
-`(Get-BitLockerVolume -MountPoint "C:").KeyProtector | Where-Object {$_.KeyProtectorType -eq 'RecoveryPassword'} | Select-Object -ExpandProperty RecoveryPassword`
-
-If you want to ensure the key is saved safely in the cloud before changing BIOS settings:
-- Open the Start menu and type Manage BitLocker.
-- Click Back up your recovery key.
-- Choose Save to your Microsoft account or Save to a file (on a USB drive).
-
-### Creating a Live USB ###
-
-You can download the Live USB .iso image from the Releases page to make a fully bootable thumb drive that contains all of these tools already bundled, for use on almost any x86-64 hardware that can boot from USB.
-
-You will need a small USB thumb drive and a free software tool to write the .ISO image to the drive.  A USB 3.0 drive is recommended.  It doesn't need to be particularly large, but at this point a 32GB device is considered small if purchasing new.  
-
-**WARNING:** *Please be aware that all data on the thumb drive will be lost by writing the Live USB image to it.*
-
-Please consult the following link for recommended software and instructions to write the image to your thumb drive:
-
-[balena Etcher](https://etcher.balena.io/)
-
-If you are familiar with this procedure you may of course use the image writing tool of your choice.
-
-
-### Using the Live USB ###
-
-The Live USB is a custom Debian-based build of a live system designed for booting from a USB thumb drive.  It has hybrid BIOS/EUFI and SecureBoot support, and comes pre-bundled with all versions of the Atari+ Update Tool.  This makes it an alternative option for both Windows and Linux users on PC x86-64 hardware without having to install anything to your local system.
-
-The available tools work the same way as described below in [Performing Atari+ Firmware Updates](performing-firmware-updates-with-the-atari-update-tool-for-linux)
-
-When you successfully boot from the Live USB system you will see a custom GRUB bootloader screen with the Atari logo.  The full Live USB desktop should boot within a few seconds.
-
-![Live USB Bootloader](img/live-01.jpg)
-
-Once booted the desktop is a stripped down experience featuring a simple launch menu.  Select the type of console your are trying to update.
-
-![Live USB Menu](img/live-02.jpg)
-
-You selection will launch one of the Linux builds of the Atari+ Firmware Update Tool.  This is the same software and follows the same procedure as described below.  
-
-![Live USB Tool](img/live-03.jpg)
-
-**NOTE:** *Unless the app is busy updating firmware, you can always exit a version of the tool and return to the selection menu by using key combos Ctrl-X or Ctrl-Q*
-
-
-
 ## Performing firmware updates with the Atari+ Update Tool for Linux ##
 
 Similar to the Windows procedure, the firmware update process on Linux occurs in two steps: updating the cartridge Dumper, and updating the Emulator.  You will need to power the device on and off during this process using specific button or switch combinations.  
@@ -236,6 +177,65 @@ To update the System, click the green Update button.  The process will take a mi
 The Update button becomes a blue "Update Again" button.  Generally you may now simply exit the program, by Ctrl-X, Ctrl-Q, or using whatever window close decoration is provided by your desktop environment.  The application is designed to actively prevent you from closing it during critical firmware write operations, but should be responsive to exit signals otherwise.
 
 The "Update Again" button may also appear if the update procedure fails for some reason, and you should see error text in the messages view and a Red Notification bar indicating a failure.
+
+---
+
+## Live USB ##
+
+As an alternative to using the AppImage, you can get the Linux update tools bundle as an all-in-one bootable Live USB image.  This image can be written to a cheap USB thumb drive and booted from most x86-64 hardware, including older Intel Mac hardware.  You will need to determine how to access the boot menu of your specific computer, which often involves tapping a key like Esc, F9 or F12 (or the Option key on Intel Macs) while the computer is initially powering on.
+
+**WARNING:**  *Newer laptops that run Windows 11 frequently come with SecureBoot enabled.  It is not recommended to disable SecureBoot, but you may have to modify a setting in your UEFI BIOS to enable the Microsoft 3rd Party CA in order to allow the Live USB image to boot (consult the help and documentation for your specific machine).  The Live USB image is UEFI compatible and has a valid signature.  However on some machines altering these settings MAY force you to provide a BitLocker 48-digit recovery key to get back into Windows.  You will need a phone or separate computer to access your recover key from Microsoft.  More info at the following link*
+
+[Find your BitLocker recovery key](https://support.microsoft.com/en-us/windows/security/encryption/find-your-bitlocker-recovery-key)
+
+*It may be more prudent to gather your recovery key from the local system BEFORE making any BIOS configuration changes, such as with the following commands:*
+
+**Cmd:**
+`manage-bde -protectors -get C:`
+
+**PowerShell:**
+`(Get-BitLockerVolume -MountPoint "C:").KeyProtector | Where-Object {$_.KeyProtectorType -eq 'RecoveryPassword'} | Select-Object -ExpandProperty RecoveryPassword`
+
+If you want to ensure the key is saved safely in the cloud before changing BIOS settings:
+- Open the Start menu and type Manage BitLocker.
+- Click Back up your recovery key.
+- Choose Save to your Microsoft account or Save to a file (on a USB drive).
+
+### Creating a Live USB ###
+
+You can download the Live USB .iso image from the Releases page to make a fully bootable thumb drive that contains all of these tools already bundled, for use on almost any x86-64 hardware that can boot from USB.
+
+You will need a small USB thumb drive and a free software tool to write the .ISO image to the drive.  A USB 3.0 drive is recommended.  It doesn't need to be particularly large, but at this point a 32GB device is considered small if purchasing new.  
+
+**WARNING:** *Please be aware that all data on the thumb drive will be lost by writing the Live USB image to it.*
+
+Please consult the following link for recommended software and instructions to write the image to your thumb drive:
+
+[balena Etcher](https://etcher.balena.io/)
+
+If you are familiar with this procedure you may of course use the image writing tool of your choice.
+
+
+### Using the Live USB ###
+
+The Live USB is a custom Debian-based build of a live system designed for booting from a USB thumb drive.  It has hybrid BIOS/EUFI and SecureBoot support, and comes pre-bundled with all versions of the Atari+ Update Tool.  This makes it an alternative option for both Windows and Linux users on PC x86-64 hardware without having to install anything to your local system.
+
+The available tools work the same way as described below in [Performing Atari+ Firmware Updates](performing-firmware-updates-with-the-atari-update-tool-for-linux)
+
+When you successfully boot from the Live USB system you will see a custom GRUB bootloader screen with the Atari logo.  The full Live USB desktop should boot within a few seconds.
+
+![Live USB Bootloader](img/live-01.jpg)
+
+Once booted the desktop is a stripped down experience featuring a simple launch menu.  Select the type of console your are trying to update.
+
+![Live USB Menu](img/live-02.jpg)
+
+You selection will launch one of the Linux builds of the Atari+ Firmware Update Tool.  This is the same software and follows the same procedure as described below.  
+
+![Live USB Tool](img/live-03.jpg)
+
+**NOTE:** *Unless the app is busy updating firmware, you can always exit a version of the tool and return to the selection menu by using key combos Ctrl-X or Ctrl-Q*
+
 
 ---
 
