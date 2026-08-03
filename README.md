@@ -9,7 +9,7 @@ The Linux build of the Atari+ Update Tools is distributed as either a standalone
 * [Jump to Live USB ISO Notes](#live-usb)
 * [Jump to 2600+ Update Instructions](#updating-the-atari-2600)
 * [Jump to 7800+ Update Instructions](#updating-the-atari-7800)
-* [Jump to 2600+ Pac-Man Edition Update Instructions](#update-the-atari-2600-pac-man-edition)
+* [Jump to 2600+ Pac-Man Edition Update Instructions](#updating-the-atari-2600-pac-man-edition)
 
 ## AppImage releases for desktop Linux distros ##
 
@@ -42,6 +42,8 @@ The file must be marked as executable.  Often you can right-click in your distro
 `chmod +x Atari_7800+_Update_Tool_2.0.1.6-r1-x86_64.AppImage`
 
 Then just run the .AppImage file from its download directory like any other command or application.
+
+
 
 ## Live USB ##
 
@@ -99,6 +101,8 @@ You selection will launch one of the Linux builds of the Atari+ Firmware Update 
 
 **NOTE:** *Unless the app is busy updating firmware, you can always exit a version of the tool and return to the selection menu by using key combos Ctrl-X or Ctrl-Q*
 
+
+
 ## Performing firmware updates with the Atari+ Update Tool for Linux ##
 
 Similar to the Windows procedure, the firmware update process on Linux occurs in two steps: updating the cartridge Dumper, and updating the Emulator.  You will need to power the device on and off during this process using specific button or switch combinations.  
@@ -108,6 +112,8 @@ You will need a good USB cable to successfully perform the firmware update of yo
 **NOTE:** *The update tool software uses USB hotplug detection and will let you know when it sees your device via messages, UI color changes, and enabling the Update button.  If you are following the correct procedure but the software is not seeing your device, suspect the USB cable and try a different one.*
 
 Connect your Atari+ console to your computer via USB, ensuring the USB cable is fully inserted at both ends for good contact.  Run the executable .AppImage and follow the procedure for your specific console version.
+
+---
 
 ### Updating the Atari 2600+ ###
 
@@ -147,6 +153,8 @@ The Update button becomes a blue "Update Again" button.  Generally you may now s
 
 The "Update Again" button may also appear if the update procedure fails for some reason, and you should see error text in the messages view and a Red Notification bar indicating a failure.
 
+---
+
 ### Updating the Atari 7800+ ###
 
 You will see a screen instructing you how to connect the Dumper for updating.
@@ -184,6 +192,8 @@ To update the System, click the green Update button.  The process will take a mi
 The Update button becomes a blue "Update Again" button.  Generally you may now simply exit the program, by Ctrl-X, Ctrl-Q, or using whatever window close decoration is provided by your desktop environment.  The application is designed to actively prevent you from closing it during critical firmware write operations, but should be responsive to exit signals otherwise.
 
 The "Update Again" button may also appear if the update procedure fails for some reason, and you should see error text in the messages view and a Red Notification bar indicating a failure.
+
+---
 
 ### Updating the Atari 2600+ Pac-Man Edition ###
 
