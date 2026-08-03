@@ -115,7 +115,7 @@ You will need a good USB cable to successfully perform the firmware update of yo
 
 **NOTE:** *The update tool software uses USB hotplug detection and will let you know when it sees your device via messages, UI color changes, and enabling the Update button.  If you are following the correct procedure but the software is not seeing your device, suspect the USB cable and try a different one.*
 
-Connect your Atari+ console to your computer via USB, ensuring the USB cable is fully inserted at both ends for good contact.  Run the executable .AppImage and follow the procedure for your specific console version.
+Connect your Atari+ console to your computer via USB, ensuring the USB cable is fully inserted at both ends for good contact.  Run the executable .AppImage appropriate for your device and follow the procedure for your specific console version.
 
 ---
 
