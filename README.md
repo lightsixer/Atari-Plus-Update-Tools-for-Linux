@@ -233,4 +233,8 @@ The Update button becomes a blue "Update Again" button.  Generally you may now s
 
 The "Update Again" button may also appear if the update procedure fails for some reason, and you should see error text in the messages view and a Red Notification bar indicating a failure.
 
+---
+
+*Images and text copyright 2026 by lightsixer.*
+
 
