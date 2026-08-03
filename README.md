@@ -230,7 +230,7 @@ Once booted the desktop is a stripped down experience featuring a simple launch 
 
 ![Live USB Menu](img/live-02.jpg)
 
-You selection will launch one of the Linux builds of the Atari+ Firmware Update Tool.  This is the same software and follows the same procedure as described below.  
+You selection will launch one of the Linux builds of the Atari+ Firmware Update Tool.  This is the same software and follows the same procedure as described above.  
 
 ![Live USB Tool](img/live-03.jpg)
 
