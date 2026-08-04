@@ -241,6 +241,6 @@ You selection will launch one of the Linux builds of the Atari+ Firmware Update 
 
 *Images and text Copyright &copy; 2026 by lightsixer.*
 
-*Atari&reg; and Atari logo are trademarks of Atari Interactive, Inc.*
+*Atari&reg; and the Atari logo are trademarks of Atari Interactive, Inc.*
 
 
