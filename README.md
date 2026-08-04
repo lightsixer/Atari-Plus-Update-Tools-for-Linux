@@ -52,9 +52,11 @@ Then just run the .AppImage file from its download directory like any other comm
 
 Similar to the Windows procedure, the firmware update process on Linux occurs in two steps: updating the cartridge Dumper, and updating the Emulator.  You will need to power the device on and off during this process using specific button or switch combinations.  
 
-You will need a good USB cable to successfully perform the firmware update of your Atari+ console.  Some cables are better than others, and some cables may work for one part of the process but not the other.  Good quality braided shield USB cables are available inexpensively from multiple sources.
+You will need a good USB cable to successfully perform the firmware update of your Atari+ console.  Some cables are better than others, and some cables may work for one part of the process but not the other.  Good quality braided shielded USB cables are available inexpensively from multiple sources.
 
 **NOTE:** *The update tool software uses USB hotplug detection and will let you know when it sees your device via messages, UI color changes, and enabling the Update button.  If you are following the correct procedure but the software is not seeing your device, suspect the USB cable and try a different one.*
+
+**NOTE:** *This software only performs firmware updates in a fixed sequence (Dumper, then Emulator/System).  However, prior to updating the Dumper firmware you may follow the procedure described below to connect the emulator System in order to test detection with your USB cable.  The messages view will indicate if the System device is visible and detected, but you still won't be able to update the System firmware until you perform the Dumper update first.  In some cases even though the device is detected the update may still subsequently fail with some cables if they are not suitable.*
 
 Connect your Atari+ console to your computer via USB, ensuring the USB cable is fully inserted at both ends for good contact.  Run the executable .AppImage appropriate for your device and follow the procedure for your specific console version.
 
