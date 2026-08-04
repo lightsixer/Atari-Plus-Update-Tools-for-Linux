@@ -98,7 +98,7 @@ To update the System, click the green Update button.  The process will take a mi
 
 The Update button becomes a blue "Update Again" button.  Generally you may now simply exit the program, by Ctrl-X, Ctrl-Q, or using whatever window close decoration is provided by your desktop environment.  The application is designed to actively prevent you from closing it during critical firmware write operations, but should be responsive to exit signals otherwise.
 
-The "Update Again" button may also appear if the update procedure fails for some reason, and you should see error text in the messages view and a Red Notification bar indicating a failure.
+The "Update Again" button may also appear if the update procedure fails for some reason, and you should see error text in the messages view and a red Notification bar indicating a failure.
 
 ---
 
@@ -138,7 +138,7 @@ To update the System, click the green Update button.  The process will take a mi
 
 The Update button becomes a blue "Update Again" button.  Generally you may now simply exit the program, by Ctrl-X, Ctrl-Q, or using whatever window close decoration is provided by your desktop environment.  The application is designed to actively prevent you from closing it during critical firmware write operations, but should be responsive to exit signals otherwise.
 
-The "Update Again" button may also appear if the update procedure fails for some reason, and you should see error text in the messages view and a Red Notification bar indicating a failure.
+The "Update Again" button may also appear if the update procedure fails for some reason, and you should see error text in the messages view and a red Notification bar indicating a failure.
 
 ---
 
@@ -178,7 +178,7 @@ To update the System, click the green Update button.  The process will take a mi
 
 The Update button becomes a blue "Update Again" button.  Generally you may now simply exit the program, by Ctrl-X, Ctrl-Q, or using whatever window close decoration is provided by your desktop environment.  The application is designed to actively prevent you from closing it during critical firmware write operations, but should be responsive to exit signals otherwise.
 
-The "Update Again" button may also appear if the update procedure fails for some reason, and you should see error text in the messages view and a Red Notification bar indicating a failure.
+The "Update Again" button may also appear if the update procedure fails for some reason, and you should see error text in the messages view and a red Notification bar indicating a failure.
 
 ---
 
