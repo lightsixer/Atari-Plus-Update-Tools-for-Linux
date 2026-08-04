@@ -4,7 +4,7 @@ This is the public binary releases repository for the custom Atari+ firmware upd
 
 **DISCLAIMER:** *This software is considered beta and is experimental.  While efforts have been made to ensure the software is reasonably correct, robust and responsive, it may still contain bugs or may not be fully hardened for all unanticipated issues and failures.  You assume some risk using this software to update your console, including potential data loss or an inoperable console device.*
 
-The Linux build of the Atari+ Update Tools is distributed as either a standalone AppImage executable for running on your Linux desktop, or as a Debian-based custom live USB .ISO image which can be written to a thumb drive and booted from most x86-64 hardware.  The AppImage build comes in three flavors, one each for the Atari 2600+, Atari 7800+ and the Atari 2600+ Pac-Man Edition.  The Live USB image includes all three of these variants and a simple menu to select the appropriate one for your device.
+The Linux build of the Atari+ Update Tools is distributed as either a standalone AppImage executable for running on your Linux desktop, or as a Debian-based custom Live USB .ISO image which can be written to a thumb drive and booted from most x86-64 hardware.  The AppImage build comes in three flavors, one each for the Atari 2600+, Atari 7800+ and the Atari 2600+ Pac-Man Edition.  The Live USB image includes all three of these variants and a simple menu to select the appropriate one for your device.
 
 ## Table of Contents
 * [Jump to AppImage Notes](#appimage-releases-for-desktop-linux-distros)
