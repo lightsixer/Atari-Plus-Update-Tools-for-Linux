@@ -222,7 +222,7 @@ If you are familiar with this procedure you may of course use the image writing 
 
 The Live USB is a custom Debian-based build of a live system designed for booting from a USB thumb drive.  It has hybrid BIOS/EUFI and SecureBoot support, and comes pre-bundled with all versions of the Atari+ Update Tool.  This makes it an alternative option for both Windows and Linux users on PC x86-64 hardware without having to install anything to your local system.
 
-The available tools work the same way as described below in [Performing Atari+ Firmware Updates](performing-firmware-updates-with-the-atari-update-tool-for-linux)
+The available tools work the same way as described below in [Performing Atari+ Firmware Updates](https://github.com/lightsixer/Atari-Plus-Update-Tools-for-Linux/blob/main/README.md#performing-firmware-updates-with-the-atari-update-tool-for-linux)
 
 When you successfully boot from the Live USB system you will see a custom GRUB bootloader screen with the Atari logo.  The full Live USB desktop should boot within a few seconds.
 
