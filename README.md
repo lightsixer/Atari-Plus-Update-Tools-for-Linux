@@ -1,6 +1,6 @@
 # Atari+ Firmware Update Tools for Linux
 
-This is the public binary releases repository for the custom Atari+ firmware update tools for Linux and x86-64.  These tools allow users of these operating systems to update their Atari+ game consoles with the latest firmware.  This software is designed to install identical firmware to that provided by the available Windows update tools without requiring a Windows computer.  The software will also backup and restore any user save data (High Score Cart, SaveKey) during the update procedure.  These features will still need to be re-enabled after the update.
+This is the public binary releases repository for the custom Atari+ firmware update tools for Linux and x86-64.  These tools allow users of these operating systems to update their Atari+ game consoles with the latest firmware.  This software is designed to install identical firmware to that provided by the available Windows update tools without requiring a Windows computer.  The software will also backup and restore any user save data (High Score Cart, SaveKey) during the update procedure.  These save data features will still need to be re-enabled after the update.
 
 **DISCLAIMER:** *This software is considered beta and is experimental.  While efforts have been made to ensure the software is reasonably correct, robust and responsive, it may still contain bugs or may not be fully hardened for all unanticipated issues and failures.  You assume some risk using this software to update your console, including potential data loss or an inoperable console device.*
 
