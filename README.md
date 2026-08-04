@@ -247,4 +247,6 @@ Your selection will launch one of the Linux builds of the Atari+ Firmware Update
 
 *Pac-Man&reg; and the Pac-Man logo are trademarks of Bandai Namco Entertainment Inc.*
 
+*All other trademarks are the property of their respective owners.*
+
 
