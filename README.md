@@ -84,7 +84,7 @@ The Notification bar will turn Yellow and the Update button will again be disabl
 
 ![Connect System Screen](img/screen-2600-04.jpg)
 
-**Now change the TV Type switch to Color.**  Hold down the *Reset* switch and flip the *Power* switch on.  Continue holding the *Reset switch (for about 3-5 seconds) until the UI detects the System device.  You will see updated messages and the Notification bar will turn green.  The Update button will again be enabled.  You can now release the *Reset* switch.  If the software does not detect your console, check the USB cable or try a different one.  
+**Now change the TV Type switch to Color.**  Hold down the *Reset* switch and flip the *Power* switch on.  Continue holding the *Reset* switch (for about 3-5 seconds) until the UI detects the System device.  You will see updated messages and the Notification bar will turn green.  The Update button will again be enabled.  You can now release the *Reset* switch.  If the software does not detect your console, check the USB cable or try a different one.  
 
 ![Console System Connect](img/console-2600-02.jpg)
 
@@ -124,7 +124,7 @@ The Notification bar will turn Yellow and the Update button will again be disabl
 
 ![Connect System Screen](img/screen-7800-04.jpg)
 
-Hold down the *Reset* button and press the *Power* button.  Continue holding the *Reset button (for about 3-5 seconds) until the UI detects the System device.  You will see updated messages and the Notification bar will turn green.  The Update button will again be enabled.  You can now release the *Reset* button.  If the software does not detect your console, check the USB cable or try a different one.  
+Hold down the *Reset* button and press the *Power* button.  Continue holding the *Reset* button (for about 3-5 seconds) until the UI detects the System device.  You will see updated messages and the Notification bar will turn green.  The Update button will again be enabled.  You can now release the *Reset* button.  If the software does not detect your console, check the USB cable or try a different one.  
 
 ![Console System Connect](img/console-7800-02.jpg)
 
@@ -164,7 +164,7 @@ The Notification bar will turn Yellow and the Update button will again be disabl
 
 ![Connect System Screen](img/screen-PME-04.jpg)
 
-**Now change the TV Type switch to Color.**  Hold down the *Reset* switch and flip the *Power* switch on.  Continue holding the *Reset switch (for about 3-5 seconds) until the UI detects the System device.  You will see updated messages and the Notification bar will turn green.  The Update button will again be enabled.  You can now release the *Reset* switch.  If the software does not detect your console, check the USB cable or try a different one.  
+**Now change the TV Type switch to Color.**  Hold down the *Reset* switch and flip the *Power* switch on.  Continue holding the *Reset* switch (for about 3-5 seconds) until the UI detects the System device.  You will see updated messages and the Notification bar will turn green.  The Update button will again be enabled.  You can now release the *Reset* switch.  If the software does not detect your console, check the USB cable or try a different one.  
 
 ![Console System Connect](img/console-PME-02.jpg)
 
