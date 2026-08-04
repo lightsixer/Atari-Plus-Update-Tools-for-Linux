@@ -33,7 +33,7 @@ chmod +x udev_install.sh
 ./udev_install.sh
 ```
 
-You only need to perform this step once and it will continue to be effective for future releases of the update tool.  The script is known to work on Fedora and Ubuntu-based systems.  It should work on other distros as well, but you may need to tweak for your specific distro.
+The intent of this script is to install a rules file under */etc/udev/rules.d/* and activate it.  You only need to perform this step once and it will continue to be effective for future runs or releases of the software.  The script is known to work on Fedora and Ubuntu-based systems.  It should work on other distros as well, but you may need to tweak for your specific distro.
 
 ### Installing and Running the AppImage ###
 
